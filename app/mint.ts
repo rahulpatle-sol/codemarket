@@ -7,8 +7,8 @@ const { TOKEN_PROGRAM_ID } = require("@solana/spl-token");
     const provider = anchor.AnchorProvider.env();
     anchor.setProvider(provider);
 
-    const idl = await anchor.Program.fetchIdl("YOUR_PROGRAM_ID", provider);
-    const program = new anchor.Program(idl, "YOUR_PROGRAM_ID", provider);
+    const idl = await anchor.Program.fetchIdl("3Qv8jFfWmPLnFY4vE48DULYtW9kXAmt3nk5nUgNvLj7M", provider);
+    const program = new anchor.Program(idl, "3Qv8jFfWmPLnFY4vE48DULYtW9kXAmt3nk5nUgNvLj7M", provider);
 
     const githubUrl = "https://github.com/rahulpatle-sol/ytduck2.0.git";
     const name = "Yt video's  downloader in local ";
