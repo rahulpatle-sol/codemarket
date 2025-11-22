@@ -162,7 +162,9 @@ anchor deploy
 ``` node mint.ts
 /// tsx-node mint.ts 
 ```
----
+---###
+### declare_id!("3Qv8jFfWmPLnFY4vE48DULYtW9kXAmt3nk5nUgNvLj7M");
+
 
 ## 💡 Usage Flow
 
